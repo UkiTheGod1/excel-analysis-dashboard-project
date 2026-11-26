@@ -4,5 +4,5 @@
 
 <img width="1576" height="650" alt="image" src="https://github.com/user-attachments/assets/033e0279-c72b-432b-883d-b490a8de742c" />
 
-<h3><br><div align="center" fontsize=20>The dashboard shows a resume of all skills that were learned prior to making it. 
-<br>Such skills involve the usage of charts, functions, formulas and data validation.</div></h3>
+<h3><br><div align="center">The dashboard shows a summary of all skills that were learned prior to creating it. 
+<br>These skills include the use of charts, functions, formulas and data validation.</div></h3>
